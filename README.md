@@ -1,0 +1,1 @@
+# spoil-privacy-policy
